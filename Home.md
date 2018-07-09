@@ -7,8 +7,9 @@
 1. Make sure the table name follows the **OEP Naming Conventions**
 1. Write the metadata string (examples and templates [here](https://github.com/OpenEnergyPlatform/examples/tree/master/metadata))
 1. Create an issue in this repository with tag **review**
-1. Get in contact with OEP contributors to find and assign reviewers
+1. Get in contact with [OEP reviewers](https://github.com/orgs/OpenEnergyPlatform/teams/reviewer) and find responsible person
 1. If necessary, revise the data and metadata
+1. Get familiar with the OEP community and become a OEP data reviewer!
 
 
 ## Naming Conventions
