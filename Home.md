@@ -38,15 +38,15 @@ Remember to add new energy-related abbreviations to the [Glossary](https://wiki.
 ### Metadata
 * Include metadata string to repo
 * Metadata file has header
-** Metadata licensed with Public Domain (CC0)
-** Authors included
+  * Metadata licensed with Public Domain (CC0)
+  * Authors included
 * Metadata follows [additional information](https://github.com/openego/data_processing/blob/master/documentation/metadata_on_table_example.sql#L15-L18)
 * All columns are described in _resources/fields_ 
 * All languages are listed
 * Open Data
-** Suitable [open license](http://licenses.opendefinition.org/)
-** All sources included (all attributions correct)
-** All links to sources included
+  * Suitable [open license](http://licenses.opendefinition.org/)
+  * All sources included (all attributions correct)
+  * All links to sources included
 * Add appropriate [OEP tags](http://openenergy-platform.org/dataedit/tags)
 
 ### Data
@@ -57,14 +57,14 @@ Remember to add new energy-related abbreviations to the [Glossary](https://wiki.
 
 * (PostGIS)-Geometry is in column named _geom_ (vector) or _rast_ (raster)
 * Data type is geometry (or raster)
-** One of the [Geometric Types](https://www.postgresql.org/docs/current/static/datatype-geometric.html) is defined
+  * One of the [Geometric Types](https://www.postgresql.org/docs/current/static/datatype-geometric.html) is defined
 * The CRS (SRID) defined is defined as [EPSG](http://spatialreference.org/ref/epsg/)
-** Original data stays with the original CRS
-** Prefered CRS of the oedb are
-1. WGS84 - EPSG: [4326](http://spatialreference.org/ref/epsg/4326/)
-1. ETRS89 / ETRS-LAEA - EPSG: [3035](http://spatialreference.org/ref/epsg/3035/)
-** Spacial Index (GIST) on column _geom_
-** All geometries are valid (ST_IsValid)
+  * Original data stays with the original CRS
+  * Prefered CRS of the oedb are
+  1. WGS84 - EPSG: [4326](http://spatialreference.org/ref/epsg/4326/)
+  1. ETRS89 / ETRS-LAEA - EPSG: [3035](http://spatialreference.org/ref/epsg/3035/)
+  * Spacial Index (GIST) on column _geom_
+  * All geometries are valid (ST_IsValid)
 
 To get a basic understanding of CRS, see e.g. [QGIS docs](https://docs.qgis.org/latest/en/docs/gentle_gis_introduction/coordinate_reference_systems.html).
 
