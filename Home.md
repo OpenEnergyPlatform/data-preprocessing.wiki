@@ -14,6 +14,7 @@
 
 ### Dos & Don'ts
 * only use lower case
+* use the singular instead of the plural.
 * use underscores
 * use ASCII characters only
 * no points, no commas
