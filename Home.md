@@ -2,7 +2,7 @@
 
 ## Process and Workflow
 
-1. Write data to the database schema **sandbox** using the OEP-API (template [here](https://github.com/OpenEnergyPlatform/examples/tree/master/api))
+1. Write data to the database schema **model_draft** using the OEP-API (template [here](https://github.com/OpenEnergyPlatform/examples/tree/master/api))
 1. Make sure the table name follows the **OEP Naming Conventions**
 1. Write the metadata string (examples and templates [here](https://github.com/OpenEnergyPlatform/examples/tree/master/metadata))
 1. Create an issue in this repository with tag **review**
