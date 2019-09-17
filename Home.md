@@ -2,6 +2,19 @@
 
 ## Process and Workflow
 
+### Contributor
+
+#### open an GitHub issue
+* Use the OEP-repository [data-preprocessing](https://github.com/OpenEnergyPlatform/data-preprocessing/issues)
+* Use the issue template (ToDo: Create template)
+
+   issue name: _review/[data-set-name]_  
+   issue tag: _review_  
+   issue text: (ToDo: Create template)  
+
+#### data upload
+* (to be continued)
+
 1. Write data to the database schema **model_draft** using the OEP-API (template [here](https://github.com/OpenEnergyPlatform/examples/tree/master/api))
 1. Make sure the table name follows the **OEP Naming Conventions**
 1. Write the metadata string (examples and templates [here](https://github.com/OpenEnergyPlatform/examples/tree/master/metadata))
