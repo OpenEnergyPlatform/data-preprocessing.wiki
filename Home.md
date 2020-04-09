@@ -93,6 +93,9 @@ Further information and guidelines regarding data management and data publicatio
 
 ## Badge system
 
+Refer to
+https://cos.io/our-services/open-science-badges/
+
 The quality of data is indicated by a badge, e.g.
 * Bronze
 * Silver
