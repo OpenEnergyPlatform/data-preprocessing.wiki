@@ -33,12 +33,13 @@
 * no points, no commas
 * no spaces
 * avoid dates
+* table and column names are limited to 50 characters
 
 ### Table Name
-* name starts with the copyright owner, source, project or model name (e.g. zensus, eGo, oemof)
+* name starts with the copyright owner, source, project or model name (e.g. zensus, ego, oemof)
 * main value (e.g. population)
 * if separated by [attribute] (e.g. by_gender)
-* with resolution [tupel] (e.g. per_mun) 
+* with resolution [tupel] (e.g. per_mun)
 
 Example: _zensus_population_by_gender_per_mun_
 Remember to add new energy-related abbreviations to the [Glossary](https://wiki.openmod-initiative.org/wiki/Category:Glossary)
