@@ -66,7 +66,7 @@ Remember to add new energy-related abbreviations to the [Glossary](https://wiki.
 
 ### Data
 * Primary Key is set
-* 
+* Fields that can be empty are specified as Nullable=True
 
 ### Geographic Data
 
